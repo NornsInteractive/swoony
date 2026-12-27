@@ -1,5 +1,11 @@
 # Swoony
 
+[简体中文](README.zh-CN.md)
+
+## First local moderation test
+
+Use two isolated browser profiles with fictional adult test identities. Open the local URL, complete entry, choose the other test identity and exchange a placeholder message. Check typing/seen indicators; send only benign text, then test block/report using the synthetic session and inspect local admin. Ending a chat clears the normal UI but encrypted archives may remain according to retention design; do not advertise disappearing messages as no retention. Check dev variables and local migration for failures. Local admin bypass is for isolated development only; never expose it. This showcase has not launched; any public deployment needs actual moderation/legal/privacy review, age-appropriate access and operational resources.
+
 An anonymous 1-on-1 chat site for adults. No sign-up: pick a nickname, see who's online, start
 chatting. Chats vanish when they end.
 
